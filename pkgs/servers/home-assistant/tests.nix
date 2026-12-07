@@ -110,6 +110,7 @@ let
       isal
     ];
     unifi_discovery = getComponentDeps "unifiprotect";
+    voice_support = getComponentDeps "homeassistant_hardware";
     xiaomi_miio = [
       arrow
     ];
